@@ -1,0 +1,1933 @@
+{
+  "appInfo" : {
+    "build" : "241.18034.62.2412.12266719",
+    "buildDate" : "2024-08-22T21:29:00Z[UTC]",
+    "productCode" : "AI",
+    "generated" : "2024-10-24T17:19:58.0158793Z",
+    "os" : "Windows 11.0",
+    "runtime" : "JetBrains s.r.o. 17.0.11 17.0.11+0--11852314"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 2147483648,
+    "numberOfProcessors" : 12,
+    "maxNumberOfIndexingThreads" : 11,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "type" : "DumbIndexing",
+  "projectIndexingActivityHistory" : {
+    "projectName" : "cindyapp",
+    "times" : {
+      "scanningIds" : [ 18 ],
+      "contentLoadingVisibleTime" : 11090838607,
+      "retrievingChangedDuringIndexingFilesTime" : 102999,
+      "separateApplyingIndexesVisibleTime" : 20576655713,
+      "updatingStart" : "2024-10-24T17:18:56.3286044Z",
+      "updatingEnd" : "2024-10-24T17:19:58.0149281Z",
+      "totalWallTimeWithPauses" : 61686470699,
+      "wallTimeOnPause" : 0,
+      "wasInterrupted" : false,
+      "dumbModeStart" : "2024-10-24T17:18:56.3286044Z",
+      "dumbWallTimeWithPauses" : 61686470699,
+      "dumbWallTimeWithoutPauses" : 61686470699,
+      "totalWallTimeWithoutPauses" : 61686470699
+    },
+    "fileCount" : {
+      "numberOfChangedDuringIndexingFiles" : 82,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringIndexingStage" : 0,
+      "numberOfFilesIndexedWithLoadingContent" : 48410,
+      "numberOfNothingToWriteFiles" : 0
+    },
+    "totalStatsPerFileType" : [ {
+      "fileType" : "HTML",
+      "partOfTotalProcessingTime" : {
+        "part" : 60656395245,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 5420439490,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2146,
+      "totalFilesSize" : 104246267,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 104246267,
+        "totalCpuTime" : 60656395245
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 2137,
+        "totalFilesSize" : 103964321,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 60303113848,
+          "total" : 60656395245
+        }
+      }, {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 9,
+        "totalFilesSize" : 281946,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 353281397,
+          "total" : 60656395245
+        }
+      } ]
+    }, {
+      "fileType" : "JAVA",
+      "partOfTotalProcessingTime" : {
+        "part" : 60409890771,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 15705728617,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 15314,
+      "totalFilesSize" : 203281248,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 203281248,
+        "totalCpuTime" : 60409890771
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 15314,
+        "totalFilesSize" : 203281248,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 60409890771,
+          "total" : 60409890771
+        }
+      } ]
+    }, {
+      "fileType" : "JavaScript",
+      "partOfTotalProcessingTime" : {
+        "part" : 56951295820,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 9860176619,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 7536,
+      "totalFilesSize" : 306523620,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 306523620,
+        "totalCpuTime" : 56951295820
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 7536,
+        "totalFilesSize" : 306523620,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 56951295820,
+          "total" : 56951295820
+        }
+      } ]
+    }, {
+      "fileType" : "PLAIN_TEXT",
+      "partOfTotalProcessingTime" : {
+        "part" : 35750439293,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 4948536460,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 6247,
+      "totalFilesSize" : 180502116,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 180502116,
+        "totalCpuTime" : 35750439293
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 6242,
+        "totalFilesSize" : 179154560,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 35622973992,
+          "total" : 35750439293
+        }
+      }, {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 5,
+        "totalFilesSize" : 1347556,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 127465301,
+          "total" : 35750439293
+        }
+      } ]
+    }, {
+      "fileType" : "textmate",
+      "partOfTotalProcessingTime" : {
+        "part" : 20020020265,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 4696019041,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 3737,
+      "totalFilesSize" : 169073517,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 169073517,
+        "totalCpuTime" : 20020020265
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 3730,
+        "totalFilesSize" : 166639792,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 19807328568,
+          "total" : 20020020265
+        }
+      }, {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 7,
+        "totalFilesSize" : 2433725,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 212691697,
+          "total" : 20020020265
+        }
+      } ]
+    }, {
+      "fileType" : "JSON",
+      "partOfTotalProcessingTime" : {
+        "part" : 19871388716,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 5524478111,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 4377,
+      "totalFilesSize" : 68391874,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 68391874,
+        "totalCpuTime" : 19871388716
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 4366,
+        "totalFilesSize" : 67971287,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 19783163021,
+          "total" : 19871388716
+        }
+      }, {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 11,
+        "totalFilesSize" : 420587,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 88225695,
+          "total" : 19871388716
+        }
+      } ]
+    }, {
+      "fileType" : "SVG",
+      "partOfTotalProcessingTime" : {
+        "part" : 14119538352,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 2481155706,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1942,
+      "totalFilesSize" : 26748428,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 26748428,
+        "totalCpuTime" : 14119538352
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1942,
+        "totalFilesSize" : 26748428,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 14119538352,
+          "total" : 14119538352
+        }
+      } ]
+    }, {
+      "fileType" : "XML",
+      "partOfTotalProcessingTime" : {
+        "part" : 12472158242,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1648859202,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 934,
+      "totalFilesSize" : 39976958,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 12472158242
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 933,
+        "totalFilesSize" : 39976544,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 12448226240,
+          "total" : 12472158242
+        }
+      }, {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 414,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 23932002,
+          "total" : 12472158242
+        }
+      } ]
+    }, {
+      "fileType" : "ObjectiveC",
+      "partOfTotalProcessingTime" : {
+        "part" : 10638664500,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1608494687,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1235,
+      "totalFilesSize" : 44331332,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 44331332,
+        "totalCpuTime" : 10638664500
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1235,
+        "totalFilesSize" : 44331332,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 10638664500,
+          "total" : 10638664500
+        }
+      } ]
+    }, {
+      "fileType" : "Markdown",
+      "partOfTotalProcessingTime" : {
+        "part" : 8874809814,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1067491669,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 747,
+      "totalFilesSize" : 4663892,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 4663892,
+        "totalCpuTime" : 8874809814
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 747,
+        "totalFilesSize" : 4663892,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 8874809814,
+          "total" : 8874809814
+        }
+      } ]
+    }, {
+      "fileType" : "CSS",
+      "partOfTotalProcessingTime" : {
+        "part" : 3721059406,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1360333898,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1223,
+      "totalFilesSize" : 10933174,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 10933174,
+        "totalCpuTime" : 3721059406
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1223,
+        "totalFilesSize" : 10933174,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 3721059406,
+          "total" : 3721059406
+        }
+      } ]
+    }, {
+      "fileType" : "Gradle",
+      "partOfTotalProcessingTime" : {
+        "part" : 818894197,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 18175101,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 12,
+      "totalFilesSize" : 22060,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 22060,
+        "totalCpuTime" : 818894197
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 12,
+        "totalFilesSize" : 22060,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 818894197,
+          "total" : 818894197
+        }
+      } ]
+    }, {
+      "fileType" : "Groovy",
+      "partOfTotalProcessingTime" : {
+        "part" : 782729904,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 91211799,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 29,
+      "totalFilesSize" : 52610,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 52610,
+        "totalCpuTime" : 782729904
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 29,
+        "totalFilesSize" : 52610,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 782729904,
+          "total" : 782729904
+        }
+      } ]
+    }, {
+      "fileType" : "Android RenderScript",
+      "partOfTotalProcessingTime" : {
+        "part" : 316325296,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 90141005,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 82,
+      "totalFilesSize" : 1133546,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 1133546,
+        "totalCpuTime" : 316325296
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 82,
+        "totalFilesSize" : 1133546,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 316325296,
+          "total" : 316325296
+        }
+      } ]
+    }, {
+      "fileType" : "GitIgnore file",
+      "partOfTotalProcessingTime" : {
+        "part" : 281951702,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 213577591,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 256,
+      "totalFilesSize" : 139865,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 139865,
+        "totalCpuTime" : 281951702
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 256,
+        "totalFilesSize" : 139865,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 281951702,
+          "total" : 281951702
+        }
+      } ]
+    }, {
+      "fileType" : "AUTO_DETECTED",
+      "partOfTotalProcessingTime" : {
+        "part" : 227855203,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 47853468,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2141,
+      "totalFilesSize" : 0,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 0,
+        "totalCpuTime" : 227855203
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 2135,
+        "totalFilesSize" : 0,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 219569701,
+          "total" : 227855203
+        }
+      }, {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 6,
+        "totalFilesSize" : 0,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 8285502,
+          "total" : 227855203
+        }
+      } ]
+    }, {
+      "fileType" : "C#",
+      "partOfTotalProcessingTime" : {
+        "part" : 210735093,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 128500203,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 132,
+      "totalFilesSize" : 149414,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 149414,
+        "totalCpuTime" : 210735093
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 132,
+        "totalFilesSize" : 149414,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 210735093,
+          "total" : 210735093
+        }
+      } ]
+    }, {
+      "fileType" : "YAML",
+      "partOfTotalProcessingTime" : {
+        "part" : 209731276,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 81485001,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 105,
+      "totalFilesSize" : 58836,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 58836,
+        "totalCpuTime" : 209731276
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 105,
+        "totalFilesSize" : 58836,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 209731276,
+          "total" : 209731276
+        }
+      } ]
+    }, {
+      "fileType" : "EditorConfig",
+      "partOfTotalProcessingTime" : {
+        "part" : 186809497,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 8528899,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 10,
+      "totalFilesSize" : 3662,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 3662,
+        "totalCpuTime" : 186809497
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 10,
+        "totalFilesSize" : 3662,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 186809497,
+          "total" : 186809497
+        }
+      } ]
+    }, {
+      "fileType" : "Shell Script",
+      "partOfTotalProcessingTime" : {
+        "part" : 120724698,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 46279906,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 82,
+      "totalFilesSize" : 226435,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 226435,
+        "totalCpuTime" : 120724698
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 82,
+        "totalFilesSize" : 226435,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 120724698,
+          "total" : 120724698
+        }
+      } ]
+    }, {
+      "fileType" : "Kotlin/Native Def",
+      "partOfTotalProcessingTime" : {
+        "part" : 107999201,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 4253301,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 5,
+      "totalFilesSize" : 56026,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 56026,
+        "totalCpuTime" : 107999201
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 5,
+        "totalFilesSize" : 56026,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 107999201,
+          "total" : 107999201
+        }
+      } ]
+    }, {
+      "fileType" : "Properties",
+      "partOfTotalProcessingTime" : {
+        "part" : 105582506,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 41737299,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 44,
+      "totalFilesSize" : 59304,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 59304,
+        "totalCpuTime" : 105582506
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 44,
+        "totalFilesSize" : 59304,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 105582506,
+          "total" : 105582506
+        }
+      } ]
+    }, {
+      "fileType" : "AIDL",
+      "partOfTotalProcessingTime" : {
+        "part" : 55114203,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 6500898,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 6,
+      "totalFilesSize" : 137170,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 137170,
+        "totalCpuTime" : 55114203
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 6,
+        "totalFilesSize" : 137170,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 55114203,
+          "total" : 55114203
+        }
+      } ]
+    }, {
+      "fileType" : "CLASS",
+      "partOfTotalProcessingTime" : {
+        "part" : 32567502,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1087801,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 1129,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 32567502
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 1129,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 32567502,
+          "total" : 32567502
+        }
+      } ]
+    }, {
+      "fileType" : "CMakeLists.txt",
+      "partOfTotalProcessingTime" : {
+        "part" : 27078301,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 4280201,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 6,
+      "totalFilesSize" : 10807,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 10807,
+        "totalCpuTime" : 27078301
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 6,
+        "totalFilesSize" : 10807,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 27078301,
+          "total" : 27078301
+        }
+      } ]
+    }, {
+      "fileType" : "Perl",
+      "partOfTotalProcessingTime" : {
+        "part" : 9186299,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1685500,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 14827,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 14827,
+        "totalCpuTime" : 9186299
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 14827,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 9186299,
+          "total" : 9186299
+        }
+      } ]
+    }, {
+      "fileType" : "SQL",
+      "partOfTotalProcessingTime" : {
+        "part" : 8111005,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1966601,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 3,
+      "totalFilesSize" : 9305,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 9305,
+        "totalCpuTime" : 8111005
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 3,
+        "totalFilesSize" : 9305,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 8111005,
+          "total" : 8111005
+        }
+      } ]
+    }, {
+      "fileType" : "Shrinker Config File",
+      "partOfTotalProcessingTime" : {
+        "part" : 6232997,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 3328500,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 4,
+      "totalFilesSize" : 3186,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 3186,
+        "totalCpuTime" : 6232997
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 4,
+        "totalFilesSize" : 3186,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 6232997,
+          "total" : 6232997
+        }
+      } ]
+    }, {
+      "fileType" : "TOML",
+      "partOfTotalProcessingTime" : {
+        "part" : 4521997,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1635400,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 7771,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 7771,
+        "totalCpuTime" : 4521997
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 7771,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 4521997,
+          "total" : 4521997
+        }
+      } ]
+    }, {
+      "fileType" : "ModuleMap",
+      "partOfTotalProcessingTime" : {
+        "part" : 4517199,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 2226000,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 7620,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 7620,
+        "totalCpuTime" : 4517199
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 7620,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 4517199,
+          "total" : 4517199
+        }
+      } ]
+    }, {
+      "fileType" : "Dictionary",
+      "partOfTotalProcessingTime" : {
+        "part" : 3347900,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 2896201,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 4,
+      "totalFilesSize" : 70,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 70,
+        "totalCpuTime" : 3347900
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 4,
+        "totalFilesSize" : 70,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 3347900,
+          "total" : 3347900
+        }
+      } ]
+    }, {
+      "fileType" : "PATCH",
+      "partOfTotalProcessingTime" : {
+        "part" : 1466599,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1165700,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 817,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 817,
+        "totalCpuTime" : 1466599
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 817,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1466599,
+          "total" : 1466599
+        }
+      } ]
+    }, {
+      "fileType" : "GitExclude file",
+      "partOfTotalProcessingTime" : {
+        "part" : 1396200,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 998400,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 240,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 240,
+        "totalCpuTime" : 1396200
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 240,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1396200,
+          "total" : 1396200
+        }
+      } ]
+    }, {
+      "fileType" : "DTD",
+      "partOfTotalProcessingTime" : {
+        "part" : 1385200,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 605199,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 498,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 498,
+        "totalCpuTime" : 1385200
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 498,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1385200,
+          "total" : 1385200
+        }
+      } ]
+    }, {
+      "fileType" : "Manifest",
+      "partOfTotalProcessingTime" : {
+        "part" : 1243198,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 704099,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 45,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 45,
+        "totalCpuTime" : 1243198
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 45,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1243198,
+          "total" : 1243198
+        }
+      } ]
+    }, {
+      "fileType" : "UNKNOWN",
+      "partOfTotalProcessingTime" : {
+        "part" : 633299,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 163598,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 96756,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 96756,
+        "totalCpuTime" : 633299
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 0,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 340600,
+          "total" : 633299
+        }
+      }, {
+        "providerName" : "Module 'cindyapp' (all roots)",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 96756,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 292699,
+          "total" : 633299
+        }
+      } ]
+    } ],
+    "totalStatsPerBaseLanguage" : [ {
+      "language" : "XML",
+      "partOfTotalProcessingTime" : {
+        "part" : 87249477039,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 56771560373,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 5023,
+      "totalFilesSize" : 170972151,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 170972151,
+        "totalCpuTime" : 87249477039
+      }
+    }, {
+      "language" : "HTML",
+      "partOfTotalProcessingTime" : {
+        "part" : 60656395245,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 60543140661,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2146,
+      "totalFilesSize" : 104246267,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 104246267,
+        "totalCpuTime" : 60656395245
+      }
+    }, {
+      "language" : "JAVA",
+      "partOfTotalProcessingTime" : {
+        "part" : 60409890771,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 70828429788,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 15314,
+      "totalFilesSize" : 203281248,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 203281248,
+        "totalCpuTime" : 60409890771
+      }
+    }, {
+      "language" : "TEXT",
+      "partOfTotalProcessingTime" : {
+        "part" : 35750439293,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 60071237631,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 6247,
+      "totalFilesSize" : 180502116,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 180502116,
+        "totalCpuTime" : 35750439293
+      }
+    }, {
+      "language" : "textmate",
+      "partOfTotalProcessingTime" : {
+        "part" : 20020020265,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 59818720212,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 3737,
+      "totalFilesSize" : 169073517,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 169073517,
+        "totalCpuTime" : 20020020265
+      }
+    }, {
+      "language" : "JSON",
+      "partOfTotalProcessingTime" : {
+        "part" : 19871388716,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 60647179282,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 4377,
+      "totalFilesSize" : 68391874,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 68391874,
+        "totalCpuTime" : 19871388716
+      }
+    }, {
+      "language" : "SVG",
+      "partOfTotalProcessingTime" : {
+        "part" : 14119538352,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 57603856877,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1942,
+      "totalFilesSize" : 26748428,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 26748428,
+        "totalCpuTime" : 14119538352
+      }
+    }, {
+      "language" : "ObjectiveC",
+      "partOfTotalProcessingTime" : {
+        "part" : 10638664500,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 56731195858,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1235,
+      "totalFilesSize" : 44331332,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 44331332,
+        "totalCpuTime" : 10638664500
+      }
+    }, {
+      "language" : "Markdown",
+      "partOfTotalProcessingTime" : {
+        "part" : 8874809814,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 56190192840,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 747,
+      "totalFilesSize" : 4663892,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 4663892,
+        "totalCpuTime" : 8874809814
+      }
+    }, {
+      "language" : "Groovy",
+      "partOfTotalProcessingTime" : {
+        "part" : 1601624101,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55140876272,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 41,
+      "totalFilesSize" : 74670,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 74670,
+        "totalCpuTime" : 1601624101
+      }
+    }, {
+      "language" : "Renderscript",
+      "partOfTotalProcessingTime" : {
+        "part" : 316325296,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55212842176,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 82,
+      "totalFilesSize" : 1133546,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 1133546,
+        "totalCpuTime" : 316325296
+      }
+    }, {
+      "language" : "IgnoreLang",
+      "partOfTotalProcessingTime" : {
+        "part" : 283347902,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55336278762,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 257,
+      "totalFilesSize" : 140105,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 140105,
+        "totalCpuTime" : 283347902
+      }
+    }, {
+      "language" : "GitIgnore",
+      "partOfTotalProcessingTime" : {
+        "part" : 281951702,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55336278762,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 256,
+      "totalFilesSize" : 139865,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 139865,
+        "totalCpuTime" : 281951702
+      }
+    }, {
+      "language" : "yaml",
+      "partOfTotalProcessingTime" : {
+        "part" : 209731276,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55204186172,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 105,
+      "totalFilesSize" : 58836,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 58836,
+        "totalCpuTime" : 209731276
+      }
+    }, {
+      "language" : "EditorConfig",
+      "partOfTotalProcessingTime" : {
+        "part" : 186809497,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55131230070,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 10,
+      "totalFilesSize" : 3662,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 3662,
+        "totalCpuTime" : 186809497
+      }
+    }, {
+      "language" : "Shell Script",
+      "partOfTotalProcessingTime" : {
+        "part" : 120724698,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55168981077,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 82,
+      "totalFilesSize" : 226435,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 226435,
+        "totalCpuTime" : 120724698
+      }
+    }, {
+      "language" : "KND",
+      "partOfTotalProcessingTime" : {
+        "part" : 107999201,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55126954472,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 5,
+      "totalFilesSize" : 56026,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 56026,
+        "totalCpuTime" : 107999201
+      }
+    }, {
+      "language" : "Properties",
+      "partOfTotalProcessingTime" : {
+        "part" : 105582506,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55164438470,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 44,
+      "totalFilesSize" : 59304,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 59304,
+        "totalCpuTime" : 105582506
+      }
+    }, {
+      "language" : "AIDL",
+      "partOfTotalProcessingTime" : {
+        "part" : 55114203,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55129202069,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 6,
+      "totalFilesSize" : 137170,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 137170,
+        "totalCpuTime" : 55114203
+      }
+    }, {
+      "language" : "CMake",
+      "partOfTotalProcessingTime" : {
+        "part" : 27078301,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55126981372,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 6,
+      "totalFilesSize" : 10807,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 10807,
+        "totalCpuTime" : 27078301
+      }
+    }, {
+      "language" : "SHRINKER_CONFIG",
+      "partOfTotalProcessingTime" : {
+        "part" : 6232997,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55126029671,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 4,
+      "totalFilesSize" : 3186,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 3186,
+        "totalCpuTime" : 6232997
+      }
+    }, {
+      "language" : "TOML",
+      "partOfTotalProcessingTime" : {
+        "part" : 4521997,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55124336571,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 7771,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 7771,
+        "totalCpuTime" : 4521997
+      }
+    }, {
+      "language" : "ModuleMap",
+      "partOfTotalProcessingTime" : {
+        "part" : 4517199,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55124927171,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 7620,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 7620,
+        "totalCpuTime" : 4517199
+      }
+    }, {
+      "language" : "GitExclude",
+      "partOfTotalProcessingTime" : {
+        "part" : 1396200,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55123699571,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 240,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 240,
+        "totalCpuTime" : 1396200
+      }
+    }, {
+      "language" : "DTD",
+      "partOfTotalProcessingTime" : {
+        "part" : 1385200,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55123306370,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 498,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 498,
+        "totalCpuTime" : 1385200
+      }
+    }, {
+      "language" : "Manifest",
+      "partOfTotalProcessingTime" : {
+        "part" : 1243198,
+        "total" : 307011800896
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 55123405270,
+        "total" : 55122701171
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 45,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 45,
+        "totalCpuTime" : 1243198
+      }
+    } ],
+    "totalStatsPerIndexer" : [ {
+      "indexId" : "IdIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 48881785396,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 46223,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1160765653,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1160765653,
+        "totalCpuTime" : 48881785396
+      }
+    }, {
+      "indexId" : "Trigram.Index",
+      "partOfTotalIndexingTime" : {
+        "part" : 30639555141,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 48369,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1160766540,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1160766540,
+        "totalCpuTime" : 30639555141
+      }
+    }, {
+      "indexId" : "fileIncludes",
+      "partOfTotalIndexingTime" : {
+        "part" : 26043700392,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 3080,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 144223225,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 144223225,
+        "totalCpuTime" : 26043700392
+      }
+    }, {
+      "indexId" : "com.android.tools.idea.dagger.index.DaggerIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 13131545530,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 15314,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 203281248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 203281248,
+        "totalCpuTime" : 13131545530
+      }
+    }, {
+      "indexId" : "Stubs",
+      "partOfTotalIndexingTime" : {
+        "part" : 10076648330,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 3913,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 149022220,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 149022220,
+        "totalCpuTime" : 10076648330
+      }
+    }, {
+      "indexId" : "html5.custom.attributes.index",
+      "partOfTotalIndexingTime" : {
+        "part" : 5030788123,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 2146,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 104246267,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 104246267,
+        "totalCpuTime" : 5030788123
+      }
+    }, {
+      "indexId" : "HtmlTagIdIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 4039685492,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 2146,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 104246267,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 104246267,
+        "totalCpuTime" : 4039685492
+      }
+    }, {
+      "indexId" : "json.file.root.values",
+      "partOfTotalIndexingTime" : {
+        "part" : 948517936,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 4377,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 68391874,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 68391874,
+        "totalCpuTime" : 948517936
+      }
+    }, {
+      "indexId" : "NavXmlIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 671961315,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 910,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 34038834,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 34038834,
+        "totalCpuTime" : 671961315
+      }
+    }, {
+      "indexId" : "RelaxSymbolIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 458994804,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 934,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 39976958,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 458994804
+      }
+    }, {
+      "indexId" : "xmlProperties",
+      "partOfTotalIndexingTime" : {
+        "part" : 437618363,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 910,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 34038834,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 34038834,
+        "totalCpuTime" : 437618363
+      }
+    }, {
+      "indexId" : "DomFileIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 349480325,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 934,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 39976958,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 349480325
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.versions.KotlinJsMetadataVersionIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 179651620,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 7536,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 306523620,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 306523620,
+        "totalCpuTime" : 179651620
+      }
+    }, {
+      "indexId" : "editorconfig.index.name",
+      "partOfTotalIndexingTime" : {
+        "part" : 169155399,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 10,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3662,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3662,
+        "totalCpuTime" : 169155399
+      }
+    }, {
+      "indexId" : "BindingXmlIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 95766471,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 934,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 39976958,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 95766471
+      }
+    }, {
+      "indexId" : "yaml.keys.name",
+      "partOfTotalIndexingTime" : {
+        "part" : 63646293,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 105,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 58836,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 58836,
+        "totalCpuTime" : 63646293
+      }
+    }, {
+      "indexId" : "XmlTagNames",
+      "partOfTotalIndexingTime" : {
+        "part" : 6015700,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 2,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 46183,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 46183,
+        "totalCpuTime" : 6015700
+      }
+    }, {
+      "indexId" : "XmlNamespaces",
+      "partOfTotalIndexingTime" : {
+        "part" : 5167700,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 2,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 46183,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 46183,
+        "totalCpuTime" : 5167700
+      }
+    }, {
+      "indexId" : "clang.format.lightIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 5046794,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1235,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 44331332,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 44331332,
+        "totalCpuTime" : 5046794
+      }
+    }, {
+      "indexId" : "SchemaTypeInheritance",
+      "partOfTotalIndexingTime" : {
+        "part" : 4801699,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 2,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 46183,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 46183,
+        "totalCpuTime" : 4801699
+      }
+    }, {
+      "indexId" : "IdeaPluginRegistrationIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 4455985,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 934,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 39976958,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 4455985
+      }
+    }, {
+      "indexId" : "com.android.tools.idea.model.AndroidManifestIndex.NAME",
+      "partOfTotalIndexingTime" : {
+        "part" : 3093395,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 20,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 37403,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 37403,
+        "totalCpuTime" : 3093395
+      }
+    }, {
+      "indexId" : "PluginIdModuleIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 1766596,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 934,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 39976958,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 1766596
+      }
+    }, {
+      "indexId" : "devkit.ExtensionPointIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 1183571,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 934,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 39976958,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 1183571
+      }
+    }, {
+      "indexId" : "PluginIdDependenciesIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 1133704,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 934,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 39976958,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 1133704
+      }
+    }, {
+      "indexId" : "devkit.ExtensionPointClassIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 1111409,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 934,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 39976958,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 39976958,
+        "totalCpuTime" : 1111409
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.vfilefinder.KotlinStdlibIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 88800,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 45,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 45,
+        "totalCpuTime" : 88800
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.vfilefinder.KotlinPartialPackageNamesIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 55700,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1129,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 55700
+      }
+    }, {
+      "indexId" : "bytecodeAnalysis",
+      "partOfTotalIndexingTime" : {
+        "part" : 18400,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1129,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 18400
+      }
+    }, {
+      "indexId" : "java.source.module.name",
+      "partOfTotalIndexingTime" : {
+        "part" : 15600,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 45,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 45,
+        "totalCpuTime" : 15600
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.vfilefinder.KotlinClassFileIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 14200,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1129,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 14200
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.versions.KotlinJvmMetadataVersionIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 7300,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1129,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 7300
+      }
+    }, {
+      "indexId" : "org.jetbrains.kotlin.idea.vfilefinder.KotlinShortClassNameFileIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 2900,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1129,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 2900
+      }
+    }, {
+      "indexId" : "KotlinTopLevelCallableByPackageShortNameIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 2700,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1129,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 2700
+      }
+    }, {
+      "indexId" : "KotlinBinaryRootToPackageIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 1699,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1129,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 1699
+      }
+    }, {
+      "indexId" : "KotlinTopLevelClassLikeDeclarationByPackageShortNameIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 801,
+        "total" : 141252485583
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1129,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1129,
+        "totalCpuTime" : 801
+      }
+    } ],
+    "statisticsOfChangedDuringIndexingFiles" : {
+      "numberOfFiles" : 82,
+      "retrievingTime" : 102999
+    },
+    "fileProviderStatistics" : [ {
+      "providerName" : "Module 'cindyapp' (all roots)",
+      "totalNumberOfIndexedFiles" : 48333,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalNumberOfNothingToWriteFiles" : 0,
+      "totalIndexingVisibleTime" : 61573004211,
+      "contentLoadingVisibleTime" : 11054811322,
+      "numberOfTooLargeForIndexingFiles" : 1,
+      "slowIndexedFiles" : [ {
+        "fileName" : "classes.html",
+        "processingTime" : 588955900,
+        "evaluationOfIndexValueChangerTime" : 547702801,
+        "contentLoadingTime" : 13484800
+      }, {
+        "fileName" : "f_0000ef",
+        "processingTime" : 612470200,
+        "evaluationOfIndexValueChangerTime" : 176533799,
+        "contentLoadingTime" : 8994500
+      }, {
+        "fileName" : "f_000070",
+        "processingTime" : 617314800,
+        "evaluationOfIndexValueChangerTime" : 170179898,
+        "contentLoadingTime" : 8224700
+      }, {
+        "fileName" : "View.java",
+        "processingTime" : 627075402,
+        "evaluationOfIndexValueChangerTime" : 585548800,
+        "contentLoadingTime" : 9503501
+      } ],
+      "filesFullyIndexedByExtensions" : [ ],
+      "separateApplyingIndexesVisibleTime" : 20508568267
+    }, {
+      "providerName" : "Refreshed files",
+      "totalNumberOfIndexedFiles" : 77,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalNumberOfNothingToWriteFiles" : 0,
+      "totalIndexingVisibleTime" : 198181392,
+      "contentLoadingVisibleTime" : 36027285,
+      "numberOfTooLargeForIndexingFiles" : 37,
+      "slowIndexedFiles" : [ ],
+      "filesFullyIndexedByExtensions" : [ ],
+      "separateApplyingIndexesVisibleTime" : 68087446
+    } ],
+    "visibleTimeToAllThreadTimeRatio" : 0.24339964395505467
+  }
+}

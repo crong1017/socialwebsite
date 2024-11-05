@@ -1,0 +1,554 @@
+{
+  "appInfo" : {
+    "build" : "241.18034.62.2412.12266719",
+    "buildDate" : "2024-08-22T21:29:00Z[UTC]",
+    "productCode" : "AI",
+    "generated" : "2024-10-24T17:33:10.5819155Z",
+    "os" : "Windows 11.0",
+    "runtime" : "JetBrains s.r.o. 17.0.11 17.0.11+0--11852314"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 2147483648,
+    "numberOfProcessors" : 12,
+    "maxNumberOfIndexingThreads" : 11,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "type" : "DumbIndexing",
+  "projectIndexingActivityHistory" : {
+    "projectName" : "cindyapp",
+    "times" : {
+      "scanningIds" : [ ],
+      "contentLoadingVisibleTime" : 319110294,
+      "retrievingChangedDuringIndexingFilesTime" : 191400,
+      "separateApplyingIndexesVisibleTime" : 255563025,
+      "updatingStart" : "2024-10-24T17:33:09.6820067Z",
+      "updatingEnd" : "2024-10-24T17:33:10.5819155Z",
+      "totalWallTimeWithPauses" : 899106200,
+      "wallTimeOnPause" : 0,
+      "wasInterrupted" : false,
+      "dumbModeStart" : "2024-10-24T17:33:09.6820067Z",
+      "dumbWallTimeWithPauses" : 899106200,
+      "dumbWallTimeWithoutPauses" : 899106200,
+      "totalWallTimeWithoutPauses" : 899106200
+    },
+    "fileCount" : {
+      "numberOfChangedDuringIndexingFiles" : 271,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringIndexingStage" : 0,
+      "numberOfFilesIndexedWithLoadingContent" : 269,
+      "numberOfNothingToWriteFiles" : 0
+    },
+    "totalStatsPerFileType" : [ {
+      "fileType" : "XML",
+      "partOfTotalProcessingTime" : {
+        "part" : 3228156611,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 888435710,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 123,
+      "totalFilesSize" : 3862248,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 3228156611
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 123,
+        "totalFilesSize" : 3862248,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 3228156611,
+          "total" : 3228156611
+        }
+      } ]
+    }, {
+      "fileType" : "JSON",
+      "partOfTotalProcessingTime" : {
+        "part" : 1357904114,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 696777701,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 128,
+      "totalFilesSize" : 1904187,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 1904187,
+        "totalCpuTime" : 1357904114
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 128,
+        "totalFilesSize" : 1904187,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 1357904114,
+          "total" : 1357904114
+        }
+      } ]
+    }, {
+      "fileType" : "HTML",
+      "partOfTotalProcessingTime" : {
+        "part" : 148619799,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 8352799,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 3,
+      "totalFilesSize" : 198641,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 198641,
+        "totalCpuTime" : 148619799
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 3,
+        "totalFilesSize" : 198641,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 148619799,
+          "total" : 148619799
+        }
+      } ]
+    }, {
+      "fileType" : "PLAIN_TEXT",
+      "partOfTotalProcessingTime" : {
+        "part" : 70663799,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 6310798,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 6,
+      "totalFilesSize" : 1509607,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 1509607,
+        "totalCpuTime" : 70663799
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 6,
+        "totalFilesSize" : 1509607,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 70663799,
+          "total" : 70663799
+        }
+      } ]
+    }, {
+      "fileType" : "textmate",
+      "partOfTotalProcessingTime" : {
+        "part" : 4621901,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1103300,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 57635,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 57635,
+        "totalCpuTime" : 4621901
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 57635,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 4621901,
+          "total" : 4621901
+        }
+      } ]
+    }, {
+      "fileType" : "Properties",
+      "partOfTotalProcessingTime" : {
+        "part" : 2929700,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 59000,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 7929,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 7929,
+        "totalCpuTime" : 2929700
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 7929,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 2929700,
+          "total" : 2929700
+        }
+      } ]
+    }, {
+      "fileType" : "AUTO_DETECTED",
+      "partOfTotalProcessingTime" : {
+        "part" : 950901,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 666401,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 0,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 0,
+        "totalCpuTime" : 950901
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 2,
+        "totalFilesSize" : 0,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 950901,
+          "total" : 950901
+        }
+      } ]
+    } ],
+    "totalStatsPerBaseLanguage" : [ {
+      "language" : "XML",
+      "partOfTotalProcessingTime" : {
+        "part" : 3376776410,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1610058508,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 126,
+      "totalFilesSize" : 4060889,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 4060889,
+        "totalCpuTime" : 3376776410
+      }
+    }, {
+      "language" : "JSON",
+      "partOfTotalProcessingTime" : {
+        "part" : 1357904114,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 2298483410,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 128,
+      "totalFilesSize" : 1904187,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 1904187,
+        "totalCpuTime" : 1357904114
+      }
+    }, {
+      "language" : "HTML",
+      "partOfTotalProcessingTime" : {
+        "part" : 148619799,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1610058508,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 3,
+      "totalFilesSize" : 198641,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 198641,
+        "totalCpuTime" : 148619799
+      }
+    }, {
+      "language" : "TEXT",
+      "partOfTotalProcessingTime" : {
+        "part" : 70663799,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1608016507,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 6,
+      "totalFilesSize" : 1509607,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 1509607,
+        "totalCpuTime" : 70663799
+      }
+    }, {
+      "language" : "textmate",
+      "partOfTotalProcessingTime" : {
+        "part" : 4621901,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1602809009,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 57635,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 57635,
+        "totalCpuTime" : 4621901
+      }
+    }, {
+      "language" : "Properties",
+      "partOfTotalProcessingTime" : {
+        "part" : 2929700,
+        "total" : 4813846825
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 1601764709,
+        "total" : 1601705709
+      },
+      "totalNumberOfFiles" : 2,
+      "totalFilesSize" : 7929,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 7929,
+        "totalCpuTime" : 2929700
+      }
+    } ],
+    "totalStatsPerIndexer" : [ {
+      "indexId" : "IdIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 620412189,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 264,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 7540247,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 7540247,
+        "totalCpuTime" : 620412189
+      }
+    }, {
+      "indexId" : "fileIncludes",
+      "partOfTotalIndexingTime" : {
+        "part" : 249087306,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 126,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 4060889,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 4060889,
+        "totalCpuTime" : 249087306
+      }
+    }, {
+      "indexId" : "Trigram.Index",
+      "partOfTotalIndexingTime" : {
+        "part" : 224624705,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 266,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 7540247,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 7540247,
+        "totalCpuTime" : 224624705
+      }
+    }, {
+      "indexId" : "Stubs",
+      "partOfTotalIndexingTime" : {
+        "part" : 123048807,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 128,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 4068818,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 4068818,
+        "totalCpuTime" : 123048807
+      }
+    }, {
+      "indexId" : "DomFileIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 78548386,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 78548386
+      }
+    }, {
+      "indexId" : "NavXmlIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 76022403,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 76022403
+      }
+    }, {
+      "indexId" : "xmlProperties",
+      "partOfTotalIndexingTime" : {
+        "part" : 46752800,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 46752800
+      }
+    }, {
+      "indexId" : "RelaxSymbolIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 41378993,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 41378993
+      }
+    }, {
+      "indexId" : "json.file.root.values",
+      "partOfTotalIndexingTime" : {
+        "part" : 22558891,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 128,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 1904187,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 1904187,
+        "totalCpuTime" : 22558891
+      }
+    }, {
+      "indexId" : "html5.custom.attributes.index",
+      "partOfTotalIndexingTime" : {
+        "part" : 14218001,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 3,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 198641,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 198641,
+        "totalCpuTime" : 14218001
+      }
+    }, {
+      "indexId" : "HtmlTagIdIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 9286800,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 3,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 198641,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 198641,
+        "totalCpuTime" : 9286800
+      }
+    }, {
+      "indexId" : "BindingXmlIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 6278888,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 6278888
+      }
+    }, {
+      "indexId" : "IdeaPluginRegistrationIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 503397,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 503397
+      }
+    }, {
+      "indexId" : "PluginIdModuleIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 156501,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 156501
+      }
+    }, {
+      "indexId" : "devkit.ExtensionPointIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 141501,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 141501
+      }
+    }, {
+      "indexId" : "PluginIdDependenciesIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 127490,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 127490
+      }
+    }, {
+      "indexId" : "devkit.ExtensionPointClassIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 126699,
+        "total" : 1513273757
+      },
+      "totalNumberOfFiles" : 123,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 3862248,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 3862248,
+        "totalCpuTime" : 126699
+      }
+    } ],
+    "statisticsOfChangedDuringIndexingFiles" : {
+      "numberOfFiles" : 271,
+      "retrievingTime" : 191400
+    },
+    "fileProviderStatistics" : [ {
+      "providerName" : "Refreshed files",
+      "totalNumberOfIndexedFiles" : 269,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalNumberOfNothingToWriteFiles" : 0,
+      "totalIndexingVisibleTime" : 959070113,
+      "contentLoadingVisibleTime" : 319110294,
+      "numberOfTooLargeForIndexingFiles" : 3,
+      "slowIndexedFiles" : [ ],
+      "filesFullyIndexedByExtensions" : [ ],
+      "separateApplyingIndexesVisibleTime" : 255563025
+    } ],
+    "visibleTimeToAllThreadTimeRatio" : 0.1992315394799897
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "appInfo" : {
+    "build" : "241.18034.62.2412.12266719",
+    "buildDate" : "2024-08-22T21:29:00Z[UTC]",
+    "productCode" : "AI",
+    "generated" : "2024-10-24T17:34:59.3109982Z",
+    "os" : "Windows 11.0",
+    "runtime" : "JetBrains s.r.o. 17.0.11 17.0.11+0--11852314"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 2147483648,
+    "numberOfProcessors" : 12,
+    "maxNumberOfIndexingThreads" : 11,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "type" : "DumbIndexing",
+  "projectIndexingActivityHistory" : {
+    "projectName" : "cindyapp",
+    "times" : {
+      "scanningIds" : [ ],
+      "contentLoadingVisibleTime" : 95970,
+      "retrievingChangedDuringIndexingFilesTime" : 329700,
+      "separateApplyingIndexesVisibleTime" : 135351,
+      "updatingStart" : "2024-10-24T17:34:59.2741278Z",
+      "updatingEnd" : "2024-10-24T17:34:59.3099969Z",
+      "totalWallTimeWithPauses" : 35674899,
+      "wallTimeOnPause" : 0,
+      "wasInterrupted" : false,
+      "dumbModeStart" : "2024-10-24T17:34:59.2741278Z",
+      "dumbWallTimeWithPauses" : 35674899,
+      "dumbWallTimeWithoutPauses" : 35674899,
+      "totalWallTimeWithoutPauses" : 35674899
+    },
+    "fileCount" : {
+      "numberOfChangedDuringIndexingFiles" : 1,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringIndexingStage" : 0,
+      "numberOfFilesIndexedWithLoadingContent" : 1,
+      "numberOfNothingToWriteFiles" : 0
+    },
+    "totalStatsPerFileType" : [ {
+      "fileType" : "PLAIN_TEXT",
+      "partOfTotalProcessingTime" : {
+        "part" : 322700,
+        "total" : 322700
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 67501,
+        "total" : 67501
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 391,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 391,
+        "totalCpuTime" : 322700
+      },
+      "biggestContributors" : [ {
+        "providerName" : "Refreshed files",
+        "numberOfFiles" : 1,
+        "totalFilesSize" : 391,
+        "partOfTotalProcessingTimeOfThisFileType" : {
+          "part" : 322700,
+          "total" : 322700
+        }
+      } ]
+    } ],
+    "totalStatsPerBaseLanguage" : [ {
+      "language" : "TEXT",
+      "partOfTotalProcessingTime" : {
+        "part" : 322700,
+        "total" : 322700
+      },
+      "partOfTotalContentLoadingTime" : {
+        "part" : 135002,
+        "total" : 67501
+      },
+      "totalNumberOfFiles" : 1,
+      "totalFilesSize" : 391,
+      "totalProcessingSpeed" : {
+        "totalBytes" : 391,
+        "totalCpuTime" : 322700
+      }
+    } ],
+    "totalStatsPerIndexer" : [ {
+      "indexId" : "Trigram.Index",
+      "partOfTotalIndexingTime" : {
+        "part" : 27399,
+        "total" : 49599
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 391,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 391,
+        "totalCpuTime" : 27399
+      }
+    }, {
+      "indexId" : "IdIndex",
+      "partOfTotalIndexingTime" : {
+        "part" : 22200,
+        "total" : 49599
+      },
+      "totalNumberOfFiles" : 1,
+      "totalNumberOfFilesIndexedByExtensions" : 0,
+      "totalFilesSize" : 391,
+      "indexValueChangerEvaluationSpeed" : {
+        "totalBytes" : 391,
+        "totalCpuTime" : 22200
+      }
+    } ],
+    "statisticsOfChangedDuringIndexingFiles" : {
+      "numberOfFiles" : 1,
+      "retrievingTime" : 329700
+    },
+    "fileProviderStatistics" : [ {
+      "providerName" : "Refreshed files",
+      "totalNumberOfIndexedFiles" : 1,
+      "totalNumberOfFilesFullyIndexedByExtensions" : 0,
+      "totalNumberOfNothingToWriteFiles" : 0,
+      "totalIndexingVisibleTime" : 458801,
+      "contentLoadingVisibleTime" : 95970,
+      "numberOfTooLargeForIndexingFiles" : 0,
+      "slowIndexedFiles" : [ ],
+      "filesFullyIndexedByExtensions" : [ ],
+      "separateApplyingIndexesVisibleTime" : 135351
+    } ],
+    "visibleTimeToAllThreadTimeRatio" : 1.4217570498915402
+  }
+}

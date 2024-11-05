@@ -1,0 +1,8 @@
+initscript {
+    dependencies {
+        classpath files([mapPath('C:/Users/cindy/Desktop/andriod app/plugins/android/lib/android-gradle.jar'), mapPath('C:/Users/cindy/Desktop/andriod app/plugins/android/lib/android-gradle.jar'), mapPath('C:/Users/cindy/Desktop/andriod app/lib/util-8.jar')])
+    }
+}
+allprojects {
+    apply plugin: com.android.ide.gradle.model.builder.AndroidStudioToolingPlugin
+}
