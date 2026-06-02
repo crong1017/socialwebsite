@@ -1,0 +1,1254 @@
+<!doctype html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>顏詩蓉 | 個人履歷</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'theme-yellow': '#fffceb',
+            'theme-light-green': '#e3fbdb',
+            'theme-green': '#d7f9c4',
+            'theme-dark-green': '#5c8a47', 
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: #ffffff; 
+      color: #334155;
+    }
+    .section-title {
+      position: relative;
+      display: inline-block;
+      padding-bottom: 0.75rem;
+      color: #0f172a;
+      font-weight: 700;
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 3rem;
+      height: 6px;
+      background: #d7f9c4;
+      border-radius: 9999px;
+    }
+    .card-hover {
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 30px -10px rgba(215, 249, 196, 0.6); 
+    }
+    .modal-enter {
+      animation: modalFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: translateY(20px) scale(0.95); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .card-tilt {
+      transform-style: preserve-3d;
+      transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+      will-change: transform;
+    }
+    .reveal { opacity: 0; transform: translateY(12px); transition: opacity 420ms ease, transform 420ms ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .zoomed { transform: scale(1.15); transition: transform 220ms ease; }
+    
+    .timeline-node {
+      transition: all 0.3s ease;
+    }
+    .timeline-node.active {
+      background-color: #5c8a47;
+      border-color: #d7f9c4;
+      transform: scale(1.3);
+      box-shadow: 0 0 10px rgba(215, 249, 196, 0.8);
+    }
+  </style>
+</head>
+<body class="antialiased text-slate-700 selection:bg-theme-green selection:text-theme-dark-green relative">
+
+  <nav class="fixed top-0 left-0 right-0 z-40 bg-white/85 backdrop-blur-md border-b border-theme-yellow">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#home" class="text-2xl font-bold text-slate-800 tracking-wider">CINDY YEN</a>
+      <div class="hidden md:flex gap-8">
+        <a href="#about" class="text-base font-medium text-slate-600 hover:text-theme-dark-green transition-colors">關於我</a>
+        <a href="#vision" class="text-base font-medium text-slate-600 hover:text-theme-dark-green transition-colors">職涯目標</a>
+        <a href="#projects" class="text-base font-medium text-slate-600 hover:text-theme-dark-green transition-colors">專案經驗</a>
+        <a href="#experience" class="text-base font-medium text-slate-600 hover:text-theme-dark-green transition-colors">學歷與技能</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="pt-36 pb-20 px-6 bg-gradient-to-br from-theme-yellow to-white">
+    <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+      <div class="w-56 h-56 md:w-64 md:h-64 flex-shrink-0 rounded-full overflow-hidden shadow-lg border-4 border-theme-green bg-white">
+        <img src="img/A0.jpg" alt="顏詩蓉" class="w-full h-full object-cover">
+      </div>
+      <div class="text-center md:text-left">
+        <h1 class="text-4xl md:text-5xl font-bold text-slate-800 mb-4 tracking-tight">顏詩蓉</h1>
+        <h2 class="text-xl text-theme-dark-green font-semibold mb-6 flex items-center justify-center md:justify-start gap-2">
+          <span>輔仁大學</span>
+          <span class="text-theme-green font-bold">|</span>
+          <span>醫療資訊與創新應用學士學位學程</span>
+        </h2>
+        <p class="text-lg leading-relaxed max-w-xl text-slate-600">
+          主要學習<strong>醫療資訊應用與創新、系統設計與數位學習</strong>。想透過大學練就的合作能力和學習態度，對資訊技術、人工智慧應用、網頁設計與系統設計更加熟練，希望能不斷提升自己的技能！
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-20 space-y-28">
+
+    <section id="about">
+      <h2 class="text-3xl mb-12 section-title">關於我</h2>
+      <div class="space-y-12 text-slate-600 leading-loose">
+        <div class="flex flex-col md:flex-row gap-8 items-start">
+          <div class="md:w-1/4 shrink-0 mt-1">
+            <h3 class="text-xl font-bold text-slate-800 border-l-4 border-theme-green pl-4">動機背景</h3>
+          </div>
+          <div class="md:w-3/4 text-lg">
+            <p>
+               大學的課程已修習程式語言、資料結構、演算法及人工智慧概論等等相關資訊課程，並製作了許多軟體設計及創新專案，涉略了一些機器/深度學習，或是前後端架構並套用於醫療及基礎應用中，但成品總覺得專案不夠完整，想要接觸現今實際專案及企業流程，將課堂所學的程式邏輯與專案經驗轉化為解決實際問題的能力，從實習累積業界開發經驗。
+            </p>
+          </div>  
+        </div>
+        
+        <div class="w-full h-px bg-slate-100 mt-12 mb-12"></div>
+        
+        <div class="flex flex-col md:flex-row gap-8 items-start">
+          <div class="md:w-1/4 shrink-0 mt-1">
+            <h3 class="text-xl font-bold text-slate-800 border-l-4 border-theme-dark-green pl-4">興趣與服務</h3>
+          </div>
+          <div class="md:w-3/4 text-lg">
+            <p>
+              除了做一些side project，我還喜歡唱歌、手作以及服務他人。校內外，我參與了服務性質的社團活動及學伴計畫，從陪伴學童的過程中體會到服務的深刻意義；也參加了數位學伴計畫！希望能朝著醫療或是教育科技的路上邁進！
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <h2 class="text-3xl mb-10 section-title">學歷與經歷</h2>
+          <div class="mb-8 pl-4 border-l-4 border-theme-green">
+            <h3 class="text-xl font-bold text-slate-800">輔仁大學</h3>
+            <p class="text-theme-dark-green font-medium text-base mt-1.5">醫療資訊與創新應用學士學位學程</p>
+            <p class="text-slate-400 text-sm mt-1.5">2023 - 至今</p>
+          </div>
+          <div class="w-full h-px bg-slate-100 my-8"></div>
+          <div class="pl-4 border-l-4 border-theme-light-green">
+            <h3 class="text-xl font-bold text-slate-800 mb-1.5">醒新愛愛社 <span class="text-base font-normal text-slate-500">(服務性質社團)</span></h3>
+            <p class="text-slate-400 text-sm mb-4">2023 - 2024</p>
+            <ul class="text-base text-slate-600 space-y-3 leading-relaxed">
+              <li class="flex items-start gap-3">
+                <span class="text-theme-dark-green mt-1">▪</span>
+                <span><strong>擔任副召：</strong>策劃並組織社團成員舉辦各項陪伴學童的活動。</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-theme-dark-green mt-1">▪</span>
+                <span><strong>擔任幹部：</strong>學習工作分配外，參加活動陪伴和教導小朋友。</span>
+              </li>
+            </ul>
+          </div>
+          <div class="w-full h-px bg-slate-100 my-8"></div>
+          
+          <div class="pl-4 border-l-4 border-theme-green">
+            <h3 class="text-xl font-bold text-slate-800 mb-1.5">112/113 輔仁偏鄉服務優良大學伴</h3>
+            <p class="text-slate-400 text-sm mb-4">2024 - 2025</p>
+            <ul class="text-base text-slate-600 space-y-3 leading-relaxed">
+              <li class="flex items-start gap-3">
+                <span class="text-theme-dark-green mt-1">▪</span>
+                <span><strong>數位教學設計：</strong>針對偏鄉學童的學習需求與程度客製化設計數位教材，透過互動方式提升學童學習動機。</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-theme-dark-green mt-1">▪</span>
+                <span><strong>跨齡溝通與陪伴：</strong>參與其他長者教學計畫，從互動中了解不同年齡層的教學需求。</span>
+              </li>
+               <li class="flex items-start gap-3">
+                <span class="text-theme-dark-green mt-1">▪</span>
+                <span><strong>經驗分享：</strong>曾在招募說明會中擔任分享演講者，分享過往經驗及教學工具。</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="w-full h-px bg-slate-100 my-8"></div>
+
+          <div class="pl-4 border-l-4 border-theme-light-green">
+            <h3 class="text-xl font-bold text-slate-800 mb-1.5">台科大數位學伴計畫</h3>
+            <p class="text-slate-400 text-sm mb-4">2024</p>
+            <ul class="text-base text-slate-600 space-y-3 leading-relaxed">
+              <li class="flex items-start gap-3">
+                <span class="text-theme-dark-green mt-1">▪</span>
+                <span><strong>素養課程：</strong>擔任數位教學學伴，分享如何靈活運用各種數位工具進行社交技巧/SDGS相關議題。</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-3xl mb-10 section-title">專業技能與認證</h2>
+          <div class="bg-theme-yellow/60 rounded-2xl p-8 mb-6 border border-theme-yellow shadow-sm">
+            <div class="grid grid-cols-2 gap-y-6 text-base">
+              <div>
+                <span class="block text-slate-500 text-sm mb-1.5">程式語言</span>
+                <span class="font-bold text-slate-700">Python, Java, JavaScript, SQL, C, C#</span>
+              </div>
+              <div>
+                <span class="block text-slate-500 text-sm mb-1.5">框架與函式庫</span>
+                <span class="font-bold text-slate-700">React, Node.js, FastAPI</span>
+              </div>
+              <div>
+                <span class="block text-slate-500 text-sm mb-1.5">開發工具</span>
+                <span class="font-bold text-slate-700">Git, GitHub</span>
+              </div>
+              <div>
+                <span class="block text-slate-500 text-sm mb-1.5">其他技能</span>
+                <span class="font-bold text-slate-700">物件導向需求分析、資料庫設計、網頁設計、MERN技能學習</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mb-8 p-4 rounded-xl border-2 border-indigo-100 bg-indigo-50 flex items-center gap-4 shadow-sm">
+            <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-indigo-500 shadow-sm shrink-0">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+            </div>
+            <div>
+              <p class="text-sm text-indigo-400 font-bold tracking-wider">專業醫療資訊證照</p>
+              <p class="text-xl font-bold text-indigo-700 mt-0.5">醫資管理師</p>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold text-slate-800 mb-5">獎項與其他能力證明</h3>
+            <ul class="text-base text-slate-600 space-y-4 leading-relaxed">
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>校內GitHub履歷製作比賽_第二名</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>113 iThome 鐵人賽完賽證明<br>
+                  <a href="https://ithelp.ithome.com.tw/users/20168357/ironman/7755" target="_blank" class="text-sm text-theme-dark-green hover:text-green-700 border-b border-dashed border-theme-dark-green pb-0.5 transition-colors">Odoo 解構：開源 ERP 平台的進階設計與實踐</a><br>
+                  <a href="https://ithelp.ithome.com.tw/users/20168357/ironman/7815?page=3" target="_blank" class="text-sm text-theme-dark-green hover:text-green-700 border-b border-dashed border-theme-dark-green pb-0.5 transition-colors mt-1 inline-block">一個網頁的誕生！教你從基礎到自行完成設計網站</a>
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>114 iThome 鐵人賽完賽證明<br>
+                  <a href="https://ithelp.ithome.com.tw/users/20168357/ironman/8493" target="_blank" class="text-sm text-theme-dark-green hover:text-green-700 border-b border-dashed border-theme-dark-green pb-0.5 transition-colors">我的30天資安攻之路防身修練：實戰×工具×AI全紀錄</a>
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>winwin打包勝利夏令營助教證明 (2025)</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>台北通城市節_黑客松初選隊伍 (2025)</span>
+              </li>
+               <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Vibecoding_青年放輕松_決選隊伍 (2025)</span>
+              </li>
+               <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Outbox 創意程式設計競賽_第一名(2026)</span>
+              </li>
+               <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>114-1書卷獎(2025)</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-theme-dark-green mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>修習智慧機器人學分學程(2025-)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="vision">
+      <h2 class="text-3xl mb-14 section-title">職涯規劃與目標</h2>
+      <div class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm relative">
+        <div class="relative w-full max-w-2xl mx-auto h-2 bg-slate-100 rounded-full mt-8 mb-16">
+          <div id="timeline-progress" class="absolute top-0 left-0 h-full bg-theme-green rounded-full transition-all duration-500 ease-out" style="width: 0%;"></div>
+          
+          <div class="absolute top-1/2 left-0 w-full flex justify-between transform -translate-y-1/2 px-1">
+            <button onclick="setTimeline(0)" class="timeline-node w-6 h-6 rounded-full bg-white border-4 border-slate-200 cursor-pointer hover:border-theme-green relative group z-10 active">
+              <span class="absolute -top-10 left-1/2 -translate-x-1/2 whitespace-nowrap text-sm font-bold text-slate-500 group-hover:text-theme-dark-green transition-colors">短期</span>
+            </button>
+            <button onclick="setTimeline(1)" class="timeline-node w-6 h-6 rounded-full bg-white border-4 border-slate-200 cursor-pointer hover:border-theme-green relative group z-10">
+              <span class="absolute -top-10 left-1/2 -translate-x-1/2 whitespace-nowrap text-sm font-bold text-slate-500 group-hover:text-theme-dark-green transition-colors">中期</span>
+            </button>
+            <button onclick="setTimeline(2)" class="timeline-node w-6 h-6 rounded-full bg-white border-4 border-slate-200 cursor-pointer hover:border-theme-green relative group z-10">
+              <span class="absolute -top-10 left-1/2 -translate-x-1/2 whitespace-nowrap text-sm font-bold text-slate-500 group-hover:text-theme-dark-green transition-colors">長期</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="timeline-content" class="min-h-[180px] transition-opacity duration-300">
+          <div class="text-center max-w-2xl mx-auto">
+            <span id="vision-badge" class="inline-block px-3 py-1 bg-theme-yellow text-theme-dark-green text-sm font-bold rounded-full mb-4 border border-theme-green"></span>
+            <h3 id="vision-title" class="text-2xl font-bold text-slate-800 mb-4"></h3>
+            <div id="vision-desc" class="text-slate-600 leading-relaxed text-left inline-block"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mt-8 bg-white p-8 md:p-10 rounded-3xl border border-slate-100 shadow-sm relative overflow-hidden group">
+        <div class="absolute -right-10 -top-10 w-40 h-40 bg-theme-light-green/60 rounded-full blur-3xl group-hover:bg-theme-green/60 transition-colors duration-700"></div>
+        
+        <div class="relative z-10">
+          <div class="flex items-center justify-between mb-5">
+            <span class="inline-block px-4 py-1.5 bg-theme-yellow text-theme-dark-green text-sm font-bold tracking-wider rounded-full border border-theme-green">
+                目前進行中專題 (2026)
+            </span>
+          </div>
+          
+          <h3 class="text-2xl md:text-3xl font-bold text-slate-800 mb-4 flex items-center gap-3">
+            藥物不良反應自動化檢測系統
+          </h3>
+          
+          <div class="text-slate-600 text-lg leading-relaxed mb-6 space-y-4">
+            <p>這是一款輔助醫療決策的系統專案，透過相關數據及關鍵字來自動顯示潛在的不良反應及相關用藥，提升醫事人員的判別效率。</p>
+            <ul class="list-none space-y-3">
+              <li class="flex items-start gap-3">
+                <span class="text-theme-dark-green mt-1">✔</span>
+                <span><strong>系統/資料庫介面設計：</strong>搭配資料庫設計及圖表顯示，規劃並實作直觀的使用者介面，確保醫療人員能流暢地操作系統並查看檢測結果。</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-theme-dark-green mt-1">✔</span>
+                <span><strong>資料採集萃取：</strong>使用迴圈及AI api使用，抓取出爬蟲資料中每個藥物產生的不同異常偵測訊號。</span>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="flex flex-wrap gap-2">
+            <span class="px-4 py-1.5 bg-slate-50 text-slate-500 text-sm font-bold rounded-xl border border-slate-200">醫療資訊</span>
+            <span class="px-4 py-1.5 bg-slate-50 text-slate-500 text-sm font-bold rounded-xl border border-slate-200">介面設計優化</span>
+            <span class="px-4 py-1.5 bg-slate-50 text-slate-500 text-sm font-bold rounded-xl border border-slate-200">資料爬蟲萃取</span>
+          </div>
+        </div>
+    </div>
+      
+    <section id="projects">
+      <h2 class="text-3xl mb-12 section-title">專案經驗</h2>
+      <p class="text-slate-500 mb-8 flex items-center gap-2"><svg class="w-5 h-5 text-theme-dark-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"></path></svg> 點擊圖片左右箭頭可切換預覽圖，點擊卡片空白處可展開詳細介紹</p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-1')">
+          <div class="h-56 bg-theme-yellow relative border-b border-slate-50 overflow-hidden group/slider">
+            <img id="card-img-project-1" src="img/A1.jpg" alt="貪吃蛇" class="w-full h-full object-cover transition-opacity duration-300">
+            <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-1', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-1', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">貪吃蛇創作</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">運用 Java 開發經典貪吃蛇遊戲，深入理解遊戲開發中的基本邏輯和畫面控制，強化程式基礎。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">Java</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">遊戲開發</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-2')">
+          <div class="h-56 bg-theme-light-green relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-2" src="img/A2.jpg" alt="網頁創作" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-2', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-2', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">多功能網頁創作</h3>
+            <p class="text-base text-slate-600 mb-4 leading-relaxed line-clamp-2">為配合課程需求，使用HTML、CSS和JavaScript設計、建構了具備多種實用功能的 Web 應用網站。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">HTML</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">CSS</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-3')">
+          <div class="h-56 bg-theme-yellow relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-3" src="img/A3.jpg" alt="演算法教學" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-3', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-3', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">帶領國小生學習基礎演算法</h3>
+            <p class="text-base text-slate-600 mb-4 leading-relaxed line-clamp-2">透過簡單的教具與互動設計，帶領國小學童理解「最快路徑」等基礎演算法邏輯與程式思維。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">演算法</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">教學設計</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-4')">
+          <div class="h-56 bg-theme-light-green relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-4" src="img/A4.jpg" alt="文藝網站" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-4', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-4', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">開發文藝活動評估介面</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">為了振興及曝光文藝活動，利用 Android Studio 開發了一個可以依使用者當日選擇推薦近期行程的介面。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">Android Studio</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">Kotlin</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-5')">
+          <div class="h-56 bg-theme-yellow relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-5" src="img/A2_3.jpg" alt="電子病歷" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-5', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-5', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">製作電子病歷系統</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">結合醫療資訊，設計並實作了一套基礎的電子病歷系統 (EMR)，確保病患紀錄與醫療資料的一致性。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">C#</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">SQL</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">Healthcare IT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-6')">
+          <div class="h-56 bg-theme-light-green relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-6" src="img/A5.jpg" alt="就診人數預估" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-6', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-6', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">疫情前後就診人數預估</h3>
+            <p class="text-base text-slate-600 mb-4 leading-relaxed line-clamp-2">使用疫情前後醫院資料，建立模型來預估就診人數變化趨勢，並視覺化未來走向。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">Python</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">數據分析</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">機器學習</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-7')">
+          <div class="h-56 bg-theme-yellow relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-7" src="img/A6.jpg" alt="智慧鞋" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-7', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-7', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">智能創新智慧鞋設計</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">設計一款內建物聯網感測器的智慧鞋網站，應用於使用者的健康數據追蹤與分析存儲。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">IoT</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">MongoDB</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">感測器</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-8')">
+          <div class="h-56 bg-theme-light-green relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-8" src="img/A7.gif" alt="環保遊戲" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-8', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-8', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">寵物與療育森林-環保遊戲</h3>
+            <p class="text-base text-slate-600 mb-4 leading-relaxed line-clamp-2">開發結合環保習慣與虛擬寵物、植物森林養成的趣味遊戲應用程式，提升環境保護的參與感。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">App開發</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">jsx</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-9')">
+          <div class="h-56 bg-theme-yellow relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-9" src="img/A8.jpg" alt="疫苗配送" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-9', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-9', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">決策分析-疫苗配送路線</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">針對醫療決策支援進行分析，利用演算法計算並規劃出最快的疫苗配送路徑，提升運輸效率。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">演算法</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">資料視覺化</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-10')">
+          <div class="h-56 bg-theme-light-green relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-10" src="img/A9.jpg" alt="AI練習" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-10', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-10', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">AI 參數練習與實作</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">進行人工智慧模型參數的測試與調整練習，並學習機器學習理論實作各種應用。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">AI模型</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">NLP</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">llamamodel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-11')">
+          <div class="h-56 bg-theme-yellow relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-11" src="img/A10.jpg" alt="MVC系統" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-11', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-11', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">MVC 公司人員計算系統</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">採用 MVC 軟體架構模式，開發針對企業內部人員管理的計算系統，強化資料與介面分離。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">MVC架構</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">C#</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">系統開發</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-12')">
+          <div class="h-56 bg-theme-light-green relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-12" src="img/A11.jpg" alt="木馬練習" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-12', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-12', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">簡易木馬程式演練</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">基於資訊安全學習的目的，於封閉安全的虛擬環境中進行程式攻防演練，建立防禦資安觀念。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">資訊安全</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">攻防演練</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">c#</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-13')">
+          <div class="h-56 bg-theme-yellow relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-13" src="img/A12.jpg" alt="皮膚癌預測" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-13', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-13', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">皮膚癌病灶測試預測</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">運用 Google Colab 環境，建立並訓練影像識別模型，以進行皮膚癌病灶的準確預測測試。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">Colab</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">深度學習</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">CNN</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative" onclick="openModal('project-14')">
+          <div class="h-56 bg-theme-light-green relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-14" src="img/A13.jpg" alt="逃生路徑" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-14', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-14', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">Colab 逃生路徑模擬</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">於 Colab 環境中利用演算法開發火災逃生路徑模擬工具，計算疏散時間並生成視覺化熱區圖。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">模擬分析</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">演算法</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm card-hover flex flex-col relative md:col-span-2" onclick="openModal('project-15')">
+          <div class="h-56 bg-theme-yellow relative border-b border-slate-50 overflow-hidden group/slider">
+             <img id="card-img-project-15" src="img/A14.jpg" alt="多功能APP" class="w-full h-full object-cover transition-opacity duration-300">
+             <div class="absolute inset-0 bg-theme-dark-green/20 opacity-0 group-hover/slider:opacity-100 transition-opacity flex items-center justify-center pointer-events-none z-10">
+              <span class="text-white font-bold tracking-widest flex items-center gap-2 px-5 py-2.5 rounded-full bg-black/40 backdrop-blur-[2px] border border-white/50">查看詳情</span>
+            </div>
+            <button onclick="changeCardImage(event, 'project-15', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button onclick="changeCardImage(event, 'project-15', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-theme-dark-green p-2 rounded-full shadow-md z-20 opacity-0 group-hover/slider:opacity-100 transition-all hover:scale-110">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="p-8 flex-grow flex flex-col pointer-events-none">
+            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">記事記帳與專注 APP</h3>
+            <p class="text-base text-slate-600 mb-6 flex-grow leading-relaxed line-clamp-2">打造整合記事、記帳與專注時間的生產力應用程式，並規劃未來導入 AI 模型做客製化推薦。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">App開發</span>
+              <span class="px-4 py-1.5 bg-theme-light-green text-theme-dark-green text-sm font-bold rounded-full">生產力工具</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="w-full mt-10 md:col-span-2">
+        <h3 class="text-2xl mb-6 font-bold flex items-center gap-3 text-slate-800">
+          <svg class="w-6 h-6 text-theme-dark-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+          Side Project 
+        </h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="p-8 bg-theme-yellow rounded-2xl border border-theme-light-green card-hover card-tilt text-left relative overflow-hidden group cursor-pointer" onclick="openModal('project-16')">
+            <div class="absolute -right-4 -top-4 w-24 h-24 bg-white/40 rounded-full blur-2xl"></div>
+            <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center mb-6 text-theme-dark-green">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 mb-3">RAG / 深度學習練習</h3>
+            <p class="text-slate-600 mb-6 leading-relaxed line-clamp-3">實作 Retrieval-Augmented Generation (RAG) 與小型深度學習推論流程，包含資料索引、向量化與簡單 Prompt 設計。未來將結合皮膚病灶評估模型做出視覺化的衛教評估系統</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-3 py-1 bg-white text-theme-dark-green text-xs font-bold rounded-md border border-slate-100">PyTorch</span>
+              <span class="px-3 py-1 bg-white text-theme-dark-green text-xs font-bold rounded-md border border-slate-100">RAG</span>
+              <span class="px-3 py-1 bg-white text-theme-dark-green text-xs font-bold rounded-md border border-slate-100">NLP</span>
+            </div>
+          </div>
+
+          <div class="p-8 bg-theme-light-green rounded-2xl border border-theme-green card-hover card-tilt text-left relative overflow-hidden group cursor-pointer" onclick="openModal('project-17')">
+            <div class="absolute -right-4 -top-4 w-24 h-24 bg-white/40 rounded-full blur-2xl"></div>
+            <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center mb-6 text-theme-dark-green">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 mb-3">前後端網站架設練習</h3>
+            <p class="text-slate-600 mb-6 leading-relaxed line-clamp-3">從資料庫、API 到前端頁面完整串接，練習部署流程與基本安全性設計（JWT、CORS、環境變數管理），未來預估做出完整的科技教育互動網站。</p>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span class="px-3 py-1 bg-white text-theme-dark-green text-xs font-bold rounded-md border border-slate-100">Node.js</span>
+              <span class="px-3 py-1 bg-white text-theme-dark-green text-xs font-bold rounded-md border border-slate-100">Express</span>
+              <span class="px-3 py-1 bg-white text-theme-dark-green text-xs font-bold rounded-md border border-slate-100">Deployment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="bg-gradient-to-b from-white to-theme-yellow border-t border-slate-100 py-20 mt-16">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-slate-800 mb-6">Let's Connect!</h2>
+      <p class="text-slate-600 text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
+        希望這個簡潔的履歷能夠幫助您更了解我的背景與目標。如有任何問題或實習合作機會，歡迎隨時聯繫我！
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-5">
+        <a href="mailto:cindyyen1017@gmail.com" class="inline-flex items-center justify-center gap-2 bg-theme-dark-green text-white px-8 py-3.5 rounded-full text-lg font-medium hover:bg-[#4a7c59] hover:shadow-lg hover:-translate-y-1 transition-all">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+          cindyyen1017@gmail.com
+        </a>
+        <a href="https://github.com/crong1017" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-white text-slate-700 border-2 border-slate-200 px-8 py-3.5 rounded-full text-lg font-medium hover:border-theme-dark-green hover:text-theme-dark-green hover:-translate-y-1 transition-all">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+          前往 GitHub
+        </a>
+      </div>
+      <div class="mt-16 text-sm text-slate-400">
+        © 2026 個人作品集.
+      </div>
+    </div>
+  </footer>
+
+  <div id="project-modal" class="fixed inset-0 z-[100] hidden items-center justify-center">
+    <div class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm" onclick="closeModal()"></div>
+    
+    <div class="relative bg-white rounded-3xl w-full max-w-6xl mx-4 max-h-[95vh] overflow-y-auto shadow-2xl modal-enter flex flex-col md:flex-row">
+      <button onclick="closeModal()" class="absolute top-4 right-4 bg-white/90 shadow hover:bg-slate-100 text-slate-600 rounded-full p-2 transition-colors z-30">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+
+      <div class="md:w-3/5 bg-slate-100 relative group/modal-slider flex items-center justify-center min-h-[300px] md:min-h-[500px]">
+        <img id="modal-img" src="" alt="專案圖片" class="w-full h-full object-contain p-4 md:p-8 transition-opacity duration-300">
+        
+        <button onclick="changeModalImage(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-slate-800 p-2 rounded-full shadow-lg z-20 transition-all hover:scale-110">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+        <button onclick="changeModalImage(1)" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-slate-800 p-2 rounded-full shadow-lg z-20 transition-all hover:scale-110">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+
+        <div id="modal-img-indicator" class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-black/60 text-white font-medium text-xs px-4 py-1.5 rounded-full backdrop-blur-md z-20">
+          1 / 1
+        </div>
+      </div>
+
+      <div class="md:w-2/5 p-8 md:p-10 flex flex-col justify-center bg-white">
+        <div id="modal-tags" class="flex flex-wrap gap-2 mb-4"></div>
+        <h2 id="modal-title" class="text-3xl font-bold text-slate-800 mb-6">專案標題</h2>
+        <div id="modal-desc" class="text-base text-slate-600 leading-loose space-y-4"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // 17 個專案資料 (15主專案 + 2 Side Project)
+    // ==========================================
+    const projectData = {
+      'project-1': {
+        title: '貪吃蛇創作',
+        images: ['img/A1.jpg'],
+        currentIndex: 0,
+        tags: ['Java', '遊戲開發'],
+        desc: `
+          <p>這是我在學習前端開發初期的代表性練習作品。運用 <strong>Java</strong> 開發出經典的貪吃蛇遊戲。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>遊戲的初始化設定與 Game Loop (遊戲迴圈) 機制。</li>
+            <li>捕捉使用者的鍵盤事件以控制蛇的移動方向。</li>
+            <li>碰撞偵測（包含撞牆與咬到自己的身體判定）。</li>
+          </ul>
+        `
+      },
+      'project-2': {
+        title: '多功能網頁創作',
+        images: ['img/A2_1.jpg', 'img/A2_2.jpg', 'img/A2.jpg'],
+        currentIndex: 0,
+        tags: ['HTML', 'CSS', 'JavaScript'],
+        desc: `
+          <p>為配合課程需求，使用HTML、CSS和JavaScript設計、建構了具備多種實用功能的 Web 應用網站。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li><strong>購物網站商城：</strong>實作了商品展示、購物車狀態管理以及結帳模擬流程。</li>
+            <li><strong>自動配色網站：</strong>利用演算法隨機產生協調的設計色票，並提供一鍵複製。</li>
+            <li><strong>旅遊建議系統：</strong>根據使用者輸入的偏好條件動態篩選。</li>
+          </ul>
+        `
+      },
+      'project-3': {
+        title: '帶領國小生學習基礎演算法',
+        images: ['img/A3.jpg'],
+        currentIndex: 0,
+        tags: ['演算法', '教學設計'],
+        desc: `
+          <p>透過簡單的教具與互動設計，帶領國小學童學習基礎演算法。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>教導學童理解「最短距離」等演算法邏輯。</li>
+            <li>結合生活情境設計任務，激發小學生的程式邏輯思維與解題興趣。</li>
+          </ul>
+        `
+      },
+      'project-4': {
+        title: '開發文藝活動評估介面',
+        images: ['img/A4.jpg'],
+        currentIndex: 0,
+        tags: ['Android Studio', 'Kotlin'],
+        desc: `
+          <p>為了振興及曝光文藝活動，利用 <strong>Android Studio</strong> 開發了一個可以透過專屬喜好選項而選擇文藝活動的介面。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>設計並實作使用者友好、好操作的介面。</li>
+            <li>使用 Kotlin 撰寫應用程式邏輯，確保程式碼的可維護性與效能。</li>
+          </ul>
+        `
+      },
+      'project-5': {
+        title: '製作電子病歷系統',
+        images: ['img/A2_3.jpg'],
+        currentIndex: 0,
+        tags: ['C#', 'SQL', 'Healthcare IT'],
+        desc: `
+          <p>結合醫療資訊，設計並實作了一套基礎的<strong>電子病歷系統 (EMR)</strong>。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>使用 <strong>C#</strong> 開發穩定的後端邏輯與表單防呆驗證。</li>
+            <li>設計並建置關聯式資料庫 <strong>SQL</strong>，確保病患看診紀錄與醫療資料的一致性。</li>
+          </ul>
+        `
+      },
+      'project-6': {
+        title: '疫情前後就診人數預估',
+        images: ['img/A5.jpg', 'img/A5_1.jpg', 'img/A5_2.jpg'],
+        currentIndex: 0,
+        tags: ['Python', '數據分析', '機器學習'],
+        desc: `
+          <p>使用疫情前後醫院資料，判斷就診紀錄來進行趨勢預估。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>進行資料清理與特徵萃取，排除極端值干擾(如過久未再訪病人族群)。</li>
+            <li>建立預測模型，分群估算病人就診頻率等級並視覺化疫情前後門診人數的變化與未來走向。</li>
+            <li>使用混淆矩陣、bagging等隨機森林，分析模型性能。</li>
+          </ul>
+        `
+      },
+      'project-7': {
+        title: '智能創新智慧鞋設計',
+        images: ['img/A6.jpg','img/A6_1.jpg'],
+        currentIndex: 0,
+        tags: ['IoT', 'MongoDB', '感測器'],
+        desc: `
+          <p>設計一款智慧鞋網站，應用於使用者的健康數據追蹤與分析。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>PWA 設計，可配合使用者頻率使用。</li>
+            <li>成功將資料連結至 <strong>MongoDB</strong> 雲端資料庫，以利後續的健康趨勢判定。</li>
+          </ul>
+        `
+      },
+      'project-8': {
+        title: '寵物與療育森林-環保遊戲',
+        images: ['img/A7.gif', 'img/A7_1.jpg', 'img/A7_2.jpg'],
+        currentIndex: 0,
+        tags: ['App開發', 'jsx', 'UI/UX'],
+        desc: `
+          <p>開發一款配合環保習慣與虛擬寵物、植物森林養成的趣味遊戲應用程式。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>玩家記錄環保任務來獲取遊戲資源。</li>
+            <li>精心設計寵物養成與進化機制，提升使用者對於環境保護的參與感與黏著度。</li>
+          </ul>
+        `
+      },
+      'project-9': {
+        title: '決策分析-疫苗配送路線',
+        images: ['img/A8.jpg'],
+        currentIndex: 0,
+        tags: ['演算法', '資料視覺化'],
+        desc: `
+          <p>針對醫療決策支援進行分析，解決緊急情況下的醫療物資配送問題。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>利用圖論演算法計算出最快、最有效率的疫苗配送路線。</li>
+            <li>將配送路徑視覺化，輔助醫療管理者進行直觀的資源調度決策。</li>
+          </ul>
+        `
+      },
+      'project-10': {
+        title: 'AI 參數練習與實作',
+        images: ['img/A9.jpg'],
+        currentIndex: 0,
+        tags: ['AI模型', '參數微調', 'NLP', 'llamamodel'],
+        desc: `
+          <p>進行人工智慧模型參數的測試與調整練習，並強化系統的資料管理效能。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>反覆調整 AI 模型參數，尋找準確率與效能的最佳平衡點。</li>
+            <li>學習機器學習理論並實作許多應用，如聲音、文字採集、影像辨識等模型套用。</li>
+          </ul>
+        `
+      },
+      'project-11': {
+        title: 'MVC 公司人員計算系統',
+        images: ['img/A10.jpg'],
+        currentIndex: 0,
+        tags: ['MVC架構', 'C#', '系統開發'],
+        desc: `
+          <p>採用 <strong>MVC 架構</strong> 模式，為企業開發專屬的內部人事與薪資出勤計算系統。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>使用 Model-View-Controller 模式，分離資料邏輯與介面。</li>
+            <li>實現人員資料 CRUD 操作與條件查詢功能。</li>
+          </ul>
+        `
+      },
+      'project-12': {
+        title: '簡易木馬程式演練',
+        images: ['img/A11.jpg'],
+        currentIndex: 0,
+        tags: ['資訊安全', '攻防演練', 'c#'],
+        desc: `
+          <p>基於資訊安全基礎學習的目的，於封閉安全的虛擬環境中進行程式攻防演練。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>練習撰寫並分析簡易木馬程式的隱蔽機制與運作原理(圖為使用c#執行檔模擬主客攻擊)。</li>
+          </ul>
+        `
+      },
+      'project-13': {
+        title: '皮膚癌病灶測試預測',
+        images: ['img/A12.jpg'],
+        currentIndex: 0,
+        tags: ['Colab', '深度學習', 'CNN'],
+        desc: `
+          <p>運用 <strong>Google Colab</strong> 環境與深度學習技術，開發醫學影像辨識模型。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>建構卷積神經網路 (CNN) 模型來學習並分類皮膚癌病灶影像。</li>
+            <li>進行模型訓練與測試，評估其在輔助醫療診斷上的準確度與可行性。(此次使用低像速照片，在kaggle上達到0.60的成績)。</li>
+          </ul>
+        `
+      },
+      'project-14': {
+        title: 'Colab 逃生路徑模擬',
+        images: ['img/A13.jpg'],
+        currentIndex: 0,
+        tags: ['模擬分析', '演算法', 'Python'],
+        desc: `
+          <p>於 Colab 環境中利用程式模擬人群在緊急情況下的火場逃生動線。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>分析不同空間障礙物設定對整體逃生疏散時間的影響。</li>
+            <li>利用熱力圖(Heatmap) 及套件動畫視覺化逃生瓶頸區，提供建築安全的參考數據。</li>
+          </ul>
+        `
+      },
+      'project-15': {
+        title: '記事記帳與專注 APP',
+        images: ['img/A14.jpg'],
+        currentIndex: 0,
+        tags: ['App開發', '生產力工具'],
+        desc: `
+          <p>打造整合多項生活實用功能的生產力行動應用程式。</p>
+          <ul class="list-disc list-inside mt-2 space-y-2">
+            <li>核心功能包含：日常記事、記帳系統以及番茄鐘專注時間追蹤。</li>
+            <li>後續規劃導入 AI 智慧分析，根據每個人的作息能客製化推薦。</li>
+          </ul>
+        `
+      },
+      'project-16': {
+        title: 'RAG / 深度學習練習',
+        images: [],
+        currentIndex: 0,
+        tags: ['PyTorch','RAG','NLP'],
+        desc: `
+          <p>實作 Retrieval-Augmented Generation 流程：包含文本資料索引、向量庫檢索，以及與 LLM 串接，並進行基礎的模型推論實驗。</p>
+        `
+      },
+      'project-17': {
+        title: '前後端網站架設練習',
+        images: [],
+        currentIndex: 0,
+        tags: ['Node.js','Express','Deployment'],
+        desc: `
+          <p>練習從關聯式資料庫、後端 API 到前端頁面的完整串接，並嘗試以 Docker 部署小型服務。使用 MERN 技術打造全端可實用的應用程式。</p>
+        `
+      }
+    };
+
+    // ==========================================
+    // 職涯規劃互動時序 (去資安化、專注精準醫療與系統維運)
+    // ==========================================
+    const timelineData = [
+      {
+        badge: '2026/3-6',
+        title: '系統架構深耕與 Side Project 實踐',
+        desc: `學習並掌握全端框架與系統相關技術，加深對 Ruby 及 MERN Stack 的理解，並導入AI模型/API串接。
+               <ul class="list-none mt-4 space-y-2 inline-block text-left">
+                 <li>▪ 熟悉 MERN (MongoDB, Express, React, Node.js) 生態系並開發應用。</li>
+                 <li>▪ 掌握 Ruby 程式語言基礎與系統相關技術。</li>
+                 <li>▪ 持續研讀人工智慧及資訊系統相關論文及技術。</li>
+               </ul>`
+      },
+      {
+        badge: '2026/6-12',
+        title: '產學合作及系統維運',
+        desc: `將技術應用於醫療或其他資訊領域，參與專案開發，並學習系統維運實務。
+               <ul class="list-none mt-4 space-y-2 inline-block text-left">
+                 <li>▪ 參與精準醫療或資訊系統的開發與優化。</li>
+                 <li>▪ 學習資料庫設計、伺服器部署與基礎系統維運流程。</li>
+                 <li>▪ 導入業界自動化測試與版本控管習慣。</li>
+               </ul>`
+      },
+      {
+        badge: '2027+',
+        title: '醫學資訊學術研討與進階應用',
+        desc: `結合資訊技術與醫療專業，深入人工智慧與精準醫療的應用，可獨立負責中小專案。
+               <ul class="list-none mt-4 space-y-2 inline-block text-left">
+                 <li>▪ 探索高階系統維運與架構設計，提升系統可觀測性。</li>
+                 <li>▪ 持續追蹤科技趨勢，發表相關技術或研究成果。</li>
+               </ul>`
+      }
+    ];
+
+    let currentTimelineIndex = 0;
+
+    function setTimeline(index) {
+      currentTimelineIndex = index;
+      
+      const nodes = document.querySelectorAll('.timeline-node');
+      nodes.forEach((node, i) => {
+        if (i <= index) {
+          node.classList.add('active');
+          node.classList.replace('border-slate-200', 'border-theme-green');
+        } else {
+          node.classList.remove('active');
+          node.classList.replace('border-theme-green', 'border-slate-200');
+        }
+      });
+
+      const progress = document.getElementById('timeline-progress');
+      const percentage = (index / (nodes.length - 1)) * 100;
+      progress.style.width = percentage + '%';
+
+      const content = document.getElementById('timeline-content');
+      content.style.opacity = 0;
+      
+      setTimeout(() => {
+        document.getElementById('vision-badge').textContent = timelineData[index].badge;
+        document.getElementById('vision-title').textContent = timelineData[index].title;
+        document.getElementById('vision-desc').innerHTML = timelineData[index].desc;
+        content.style.opacity = 1;
+      }, 200);
+    }
+
+    // ==========================================
+    // 圖片切換與彈窗邏輯
+    // ==========================================
+    function changeCardImage(event, projectId, direction) {
+      event.stopPropagation(); 
+      const project = projectData[projectId];
+      if (!project || project.images.length <= 1) return;
+
+      project.currentIndex += direction;
+      if (project.currentIndex < 0) {
+        project.currentIndex = project.images.length - 1;
+      } else if (project.currentIndex >= project.images.length) {
+        project.currentIndex = 0;
+      }
+
+      const imgElement = document.getElementById(`card-img-${projectId}`);
+      if (imgElement) {
+        imgElement.style.opacity = 0.5;
+        setTimeout(() => {
+          imgElement.src = project.images[project.currentIndex];
+          imgElement.style.opacity = 1;
+        }, 150);
+      }
+    }
+
+    const modal = document.getElementById('project-modal');
+    let currentModalProject = null;
+
+    function openModal(projectId) {
+      currentModalProject = projectId;
+      const data = projectData[projectId];
+      if (!data) return;
+
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-desc').innerHTML = data.desc;
+      document.getElementById('modal-tags').innerHTML = data.tags.map(tag => 
+        `<span class="px-4 py-1.5 bg-slate-100 text-slate-600 text-sm font-bold tracking-wider rounded-md">${tag}</span>`
+      ).join('');
+
+      const modalImg = document.getElementById('modal-img');
+      const indicator = document.getElementById('modal-img-indicator');
+      
+      if (!data.images || data.images.length === 0) {
+        if (modalImg) modalImg.style.display = 'none';
+        if (indicator) indicator.style.display = 'none';
+        document.querySelectorAll('#project-modal button[onclick^="changeModalImage"]').forEach(btn => btn.style.display = 'none');
+      } else {
+        if (modalImg) modalImg.style.display = '';
+        if (indicator) indicator.style.display = '';
+        document.querySelectorAll('#project-modal button[onclick^="changeModalImage"]').forEach(btn => btn.style.display = data.images.length > 1 ? '' : 'none');
+        updateModalImageDisplay();
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = ''; 
+      currentModalProject = null;
+    }
+
+    function changeModalImage(direction) {
+      if (!currentModalProject) return;
+      const project = projectData[currentModalProject];
+      if (!project || !project.images || project.images.length <= 1) return;
+      
+      project.currentIndex += direction;
+      if (project.currentIndex < 0) {
+        project.currentIndex = project.images.length - 1;
+      } else if (project.currentIndex >= project.images.length) {
+        project.currentIndex = 0;
+      }
+
+      updateModalImageDisplay();
+      
+      const imgElement = document.getElementById(`card-img-${currentModalProject}`);
+      if (imgElement) {
+        imgElement.src = project.images[project.currentIndex];
+      }
+    }
+
+    function updateModalImageDisplay() {
+      const project = projectData[currentModalProject];
+      const modalImg = document.getElementById('modal-img');
+      const indicator = document.getElementById('modal-img-indicator');
+      
+      modalImg.style.opacity = 0.5;
+      setTimeout(() => {
+        modalImg.src = project.images[project.currentIndex];
+        modalImg.style.opacity = 1;
+      }, 150);
+      
+      indicator.textContent = `${project.currentIndex + 1} / ${project.images.length}`;
+    }
+
+    // ==========================================
+    // 網頁載入與特效初始化
+    // ==========================================
+    window.onload = () => {
+      Object.keys(projectData).forEach(id => {
+        const imgEl = document.getElementById(`card-img-${id}`);
+        if (imgEl && projectData[id].images && projectData[id].images.length > 0) {
+          imgEl.src = projectData[id].images[0];
+        }
+      });
+      setTimeline(0);
+    };
+
+    (function enableCardTilt(){
+      const cards = document.querySelectorAll('.card-hover');
+      cards.forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5; 
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          const tiltX = (-y * 6).toFixed(2);
+          const tiltY = (x * 6).toFixed(2);
+          card.style.transform = `perspective(800px) rotateX(${tiltX}deg) rotateY(${tiltY}deg)`;
+          card.style.boxShadow = `${-tiltY}px ${tiltX}px 30px rgba(16,185,129,0.08)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+          card.style.boxShadow = '';
+        });
+      });
+    })();
+
+    (function modalImageZoom(){
+      const modalImg = document.getElementById('modal-img');
+      if (!modalImg) return;
+      modalImg.addEventListener('dblclick', () => {
+        modalImg.classList.toggle('zoomed');
+      });
+    })();
+
+    (function revealOnScroll(){
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) e.target.classList.add('visible');
+        });
+      }, {threshold: 0.12});
+      document.querySelectorAll('section').forEach(s => s.classList.add('reveal'));
+      document.querySelectorAll('section').forEach(s => obs.observe(s));
+    })();
+
+    document.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
